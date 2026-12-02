@@ -1,0 +1,178 @@
+{
+	"default": "/dist/web.min.mjs",
+	"files": [
+		{
+			"type": "directory",
+			"name": "dist",
+			"files": [
+				{
+					"type": "directory",
+					"name": "_chunks",
+					"files": [
+						{
+							"type": "file",
+							"name": "cli-imports.mjs",
+							"hash": "NvfyaHo+9+MBSvwNXAEPFlWobJsY5ykqXcDPJuNOtGA=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1053
+						},
+						{
+							"type": "file",
+							"name": "client.mjs",
+							"hash": "ycwjHtRqFptqXa3wQN1eGezeJRUrsLCa0erRQlxEB1s=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 179350
+						},
+						{
+							"type": "file",
+							"name": "core.mjs",
+							"hash": "AeLKgctn0ibFZnP9dux3jL8M8pQpfs3RyPvmiUQcTnw=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 1067983
+						},
+						{
+							"type": "file",
+							"name": "index.d.mts",
+							"hash": "e9XFfrI257K3OvYf5eeW9kw3JsjdGZdXYtIXzay811I=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 433331
+						},
+						{
+							"type": "file",
+							"name": "node.mjs",
+							"hash": "2ZZkU0qUbI9cUrVB5D2LS0pFF8Eh1YpUerUftsAq2W0=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 588856
+						},
+						{
+							"type": "file",
+							"name": "rolldown-runtime.mjs",
+							"hash": "SykoYab3fMHJNoTdIddTj1GrK++WIAaUhtmGnKOfhtU=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 382
+						},
+						{
+							"type": "file",
+							"name": "vk-host.mjs",
+							"hash": "MRRBkdH0JqQGM5Us3kzKZtcaXHfMNKZ0GxK8UeBYVh4=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 410
+						},
+						{
+							"type": "file",
+							"name": "vk-shader.mjs",
+							"hash": "EPpY44TBeGKCqTgUX482s2vJsucNc8SBNLDAwBivtOc=",
+							"time": "1985-10-26T08:15:00.000Z",
+							"size": 43
+						}
+					]
+				},
+				{
+					"type": "file",
+					"name": "cli.d.mts",
+					"hash": "9MXPm7eOhfFdwnGAJgY3zySyokvDngeIeDo6zMTd5hQ=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 9
+				},
+				{
+					"type": "file",
+					"name": "cli.mjs",
+					"hash": "qgNbOQO28zYcSLMFDvJNZrYe4iMnlKhyqV/7f9BhWrc=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 42790
+				},
+				{
+					"type": "file",
+					"name": "kwvk-naga.wasm",
+					"hash": "AyMfsMps4iFLkVJznmWJx3E8bC26HxIm0PuXTKhzH2M=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 1478539
+				},
+				{
+					"type": "file",
+					"name": "node.d.mts",
+					"hash": "oIct+M5ODdYa9mh8qOE+B5QW/y+badCaAJq1O9nRvsc=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 24619
+				},
+				{
+					"type": "file",
+					"name": "node.mjs",
+					"hash": "Vu9B5XTFx38VKzliEpi0id2Az6mdWNWT0bo1MhqyHDY=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 8019
+				},
+				{
+					"type": "file",
+					"name": "unkernel.wasm",
+					"hash": "oKTv18DTIfq3+x0odllVBYb8eq0M1BxkX+Dj8JC6Eqs=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 12692003
+				},
+				{
+					"type": "file",
+					"name": "virgl.mjs",
+					"hash": "qyRMa700sio2owQrAay5JBLRCe9/bKYcQavBstgnYRU=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 112812
+				},
+				{
+					"type": "file",
+					"name": "virgl.wasm",
+					"hash": "jQ+l/5rHyTYPgv09iLUw4tlRAHbQ1v7wp/8ss0TTWXk=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 490165
+				},
+				{
+					"type": "file",
+					"name": "web.d.mts",
+					"hash": "ze+zINKc93uocppJve0rMeFlwyPT2iTnUNcJyM3czqA=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 60370
+				},
+				{
+					"type": "file",
+					"name": "web.mjs",
+					"hash": "Ul7mbEwBJtjYpNB1Zi4HuBsqYPazA8d4M7Hw4w/bhjM=",
+					"time": "1985-10-26T08:15:00.000Z",
+					"size": 681149
+				}
+			]
+		},
+		{
+			"type": "file",
+			"name": "LICENSE",
+			"hash": "Ix9+3Mc1LXc0qW7vC4Aw93mCZ4xRaHb8uB4lsy1oVkw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 18002
+		},
+		{
+			"type": "file",
+			"name": "LICENSE-MIT",
+			"hash": "4qohmmTHa1vQbRd8QimpXt//RKAnavnrS0uOIMYT4F4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1083
+		},
+		{
+			"type": "file",
+			"name": "package.json",
+			"hash": "wfc2Q/YoYAHSnDSf5EU8EYb2GHULxt1wIJ9B4Vpldho=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3425
+		},
+		{
+			"type": "file",
+			"name": "README.md",
+			"hash": "ipR5V3zL3HGOWd/zhkmo89xTXzjkBrwfnL2dYxpz0a0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 49366
+		},
+		{
+			"type": "file",
+			"name": "THIRD-PARTY.md",
+			"hash": "Oq9E6GgPmKXDeRj0c5eztopbpCa1zM4hoFmwT3zB2rQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7117
+		}
+	]
+}
